@@ -36,6 +36,7 @@ Windows:
 7. Download broker from [releases](https://github.com/mbto/funnyranks/releases) (.jar)
 8. Download config file `application.properties` from [https://github.com/mbto/funnyranks/blob/master/src/main/resources/application.properties](https://raw.githubusercontent.com/mbto/funnyranks/master/src/main/resources/application.properties)
 9. Configure values in `application.properties` as you need:
+* `funnyranks.broker.name=broker_1` - **unique broker name**. Each broker instance must have unique broker name per hosting.
 * `funnyranks.datasource.jdbcUrl=jdbc:mysql://127.0.0.1:3306/`
 * `funnyranks.datasource.username=funnyranks`
 * `funnyranks.datasource.password=funnyranks (or yours)`
