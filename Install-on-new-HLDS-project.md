@@ -56,6 +56,8 @@ funnyranks_language "en" // Available "en" or "ru"
 12. Start a HLDS server or changelevel map
 
 Done
+
+
 ![de_dust20000](https://user-images.githubusercontent.com/8545291/131224459-b25b24a9-43a0-4a3b-9111-b7107d8bbe97.jpg)
 ![de_dust20001](https://user-images.githubusercontent.com/8545291/131224460-79f60128-149d-4ac4-90b8-136b0d9fd039.jpg)
 ![de_dust20003](https://user-images.githubusercontent.com/8545291/131228674-22641f02-bbeb-44de-ab12-4c9dabc894ce.jpg)
