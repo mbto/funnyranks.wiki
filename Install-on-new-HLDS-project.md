@@ -29,9 +29,9 @@ Windows:
 ```
 "C:\Program Files\MySQL\MySQL Server 8.0\bin\mysql.exe" -u root --password=root --comments funnyranks_stats_project1 < "C:\funnyranks_stats.sql"
 ```
-6. Login in broker as project manager [http://127.0.0.1:8080/](http://127.0.0.1:8080/)
-(Before this step - broker manager (hosting admin) must add a project manager in [http://127.0.0.1:8080/managers](http://127.0.0.1:8080/managers))
-7. Choose your project in [http://127.0.0.1:8080/projects](http://127.0.0.1:8080/projects)
+6. Login in broker as project manager [http://provided_by_game_hosting:8080/](http://provided_by_game_hosting:8080/)
+(Before this step - broker manager (hosting admin) must add a project manager in [http://provided_by_game_hosting:8080/managers](http://provided_by_game_hosting:8080/managers))
+7. Choose your project in [http://provided_by_game_hosting:8080/projects](http://provided_by_game_hosting:8080/projects)
 8. Add a ports (determine HLDS port `Execute 'net_address' at HLDS server console or rcon`)
 9. Click button 'Apply project changes' for apply all the changes that were in the project
 10. Add settings in `server.cfg` file:
@@ -45,7 +45,7 @@ mp_logdetail 0 // It's optional. Log damage from: 0-off; 1-opponents; 2-of their
 11. Download [plugin funnyranks.amxx](https://github.com/mbto/funnyranks/tree/master/amxx-plugin), move into addons/amxmodx/plugins
 12. Add settings in `amxx.cfg` file:
 ```
-funnyranks_db_host "127.0.0.1:3306"
+funnyranks_db_host "ip_of_project_database:3306"
 funnyranks_db_username "funnyranks_stats_project1"
 funnyranks_db_password "funnyranks_stats_project1"
 funnyranks_db_schema "funnyranks_stats_project1"
