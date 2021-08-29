@@ -42,7 +42,8 @@ log on
 sv_logsecret 0 // 0-standard logging, without S2A_LOGKEY.
 mp_logdetail 0 // It's optional. Log damage from: 0-off; 1-opponents; 2-of their own; 3-both from opponents and from their own. The funnyranks doesn't need player's damages, so 0.
 ```
-11. Add settings in `amxx.cfg` file:
+11. Download [plugin funnyranks.amxx](https://github.com/mbto/funnyranks/tree/master/amxx-plugin), move into addons/amxmodx/plugins
+12. Add settings in `amxx.cfg` file:
 ```
 funnyranks_db_host "127.0.0.1:3306"
 funnyranks_db_username "funnyranks_stats_project1"
@@ -53,7 +54,7 @@ funnyranks_merge_type "1" // 1 - nick, 2 - IP, 3 - SteamID. This value should be
 funnyranks_language "en" // Available "en" or "ru"
 ```
 
-12. Start a HLDS server or changelevel map
+13. Start a HLDS server or changelevel map
 
 Done
 
