@@ -78,3 +78,5 @@ Example /top15 players (synthetic data):
 
 
 ![top10](https://user-images.githubusercontent.com/8545291/131252609-83a321b3-983c-4992-b0ef-2c39baba8d2c.png)
+
+![top10](https://user-images.githubusercontent.com/8545291/131256552-2458d7fe-623e-4d24-b1b8-1fd5252fa797.png)
