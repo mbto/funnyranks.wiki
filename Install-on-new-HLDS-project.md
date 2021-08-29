@@ -65,10 +65,16 @@ Done
 ![de_dust20004](https://user-images.githubusercontent.com/8545291/131224464-55a75722-ca5b-4ec9-9d99-a9a9f1c7a1d5.jpg)
 ![de_dust20005](https://user-images.githubusercontent.com/8545291/131224465-fa73f2b2-a6bf-42a3-a028-5680f38d1fbb.jpg)
 
+English version:
+
+
 ![de_dust20003](https://user-images.githubusercontent.com/8545291/131229909-62f67cb3-1e3c-4784-8955-57bc111bbcd2.jpg)
 ![de_dust20004](https://user-images.githubusercontent.com/8545291/131229910-a9bc4d30-5c73-4041-8ee2-9ab219cf7688.jpg)
 ![de_dust20005](https://user-images.githubusercontent.com/8545291/131229905-3827b645-eff5-4850-9ab9-4798083267db.jpg)
 ![de_dust20006](https://user-images.githubusercontent.com/8545291/131229906-d1870fd4-37d6-4fb9-b1b6-826272fdeed7.jpg)
 ![de_dust20007](https://user-images.githubusercontent.com/8545291/131229908-83bcee04-ade3-49a9-8753-8020a016e793.jpg)
 
-![top10](https://user-images.githubusercontent.com/8545291/131239409-30f2cbab-a921-40e7-88f6-9ea3def3be14.png)
+Example /top15 players (synthetic data):
+
+
+![top10](https://user-images.githubusercontent.com/8545291/131252609-83a321b3-983c-4992-b0ef-2c39baba8d2c.png)
