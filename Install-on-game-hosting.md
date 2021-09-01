@@ -1,6 +1,7 @@
 **Install on game hosting**
 1. Install Java 11 from at [adoptopenjdk.net](https://adoptopenjdk.net/releases.html?variant=openjdk11&jvmVariant=hotspot) or [github.com/raphw/raphw.github.io](https://github.com/raphw/raphw.github.io/blob/master/openjdk/openjdk.csv) or [oracle.com/java](https://www.oracle.com/java/technologies/javase-downloads.html) if not installed
 2. Install MySQL server 8+ or use existed
+
 Be sure, MySQL server have a default time-zone setting in [mysqld] section, example:
 ```
 [mysqld]
