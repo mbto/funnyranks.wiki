@@ -25,7 +25,7 @@
 * No More Room in Hell Dedicated Server (AppID 317670)
 * Day of Infamy Dedicated Server (AppID 462310)
 
-*For developers: You can extends [MessageHandler](https://github.com/mbto/funnyranks/blob/master/modules/broker/src/main/java/com/github/mbto/funnyranks/handlers/MessageHandler.java) class and implement logs handler for another game engine*
+*For developers: You can extends [MessageHandler](https://github.com/mbto/funnyranks/blob/master/src/main/java/com/github/mbto/funnyranks/broker/handlers/MessageHandler.java) class and implement logs handler for another game engine*
 
 **By what criteria is statistics collected?**
 * By player name (game nick) / IP / Steam ID
@@ -40,12 +40,34 @@
 * Because AMXMODX already uses the mysql_amxx module to work with MySQL
 
 **What version of MySQL server to use?**
-* The broker was developed & tested with MySQL server 8.0.21. The software is provided "as is" by [LICENSE](https://github.com/mbto/funnyranks/blob/master/LICENSE)
+* The broker was developed & tested with MySQL server 8.0.31. The software is provided "as is" by [LICENSE](https://github.com/mbto/funnyranks/blob/master/LICENSE)
 
 **What logging variables are better not to change so that the broker works correctly?**
 * I think it's 3 variables:
 	* `logaddress ip port`
 	* `log on`
 	* `sv_logsecret 0`
+
+**What MySQL procedures broker uses?**
+* This is default MySQL procedures in funnyranks_stats.sql:
+	* HistoryByIdOrAll(target_id /*int*/, display_type /*varchar(7)*/, lang /*varchar(5)*/, is_unicode /*tinyint*/, poffset /*int*/, plimit /*int*/);
+	* HistoryByIdOrAllPrettyRanks(target_id /*int*/, display_type /*varchar(7)*/, lang /*varchar(5)*/, is_unicode /*tinyint*/, poffset /*int*/, plimit /*int*/);
+	* PlayerById(display_type /*varchar(7)*/, target_id /*int*/, lang /*varchar(5)*/, is_unicode /*tinyint*/);
+	* PlayerByIp(ip /*varchar(15)*/, lang /*varchar(5)*/, is_unicode /*tinyint*/);
+	* PlayerByName(name /*varchar(31)*/, lang /*varchar(5)*/, is_unicode /*tinyint*/);
+	* PlayerBySteamId2(steamId2 /*varchar(22)*/, lang /*varchar(5)*/, is_unicode /*tinyint*/);
+	* PlayerBySteamId64(steamId64 /*decimal*/, lang /*varchar(5)*/, is_unicode /*tinyint*/);
+	* Top(display_type /*varchar(7)*/, lang /*varchar(5)*/, poffset /*int*/, plimit /*int*/, is_unicode /*tinyint*/);
+	* TopCursor(display_type /*varchar(7)*/, lang /*varchar(5)*/, last_level /*int*/, last_time_secs /*int*/, last_id /*int*/, cursor_direction /*varchar(4)*/, plimit /*int*/, is_unicode /*tinyint*/);
+* Broker used:
+	* PlayerByIp
+	* PlayerByName
+	* PlayerBySteamId64
+* AMXX plugin used:
+	* PlayerByIp
+	* PlayerByName
+	* PlayerBySteamId2
+	* Top
+	
 * Make sure that there are no duplicates in the logaddress commands, otherwise the logs will be duplicated, for example, **logaddress ip port** and **logaddress_add ip port**
 * Execute **logaddress_del ip port** to remove duplicates.
