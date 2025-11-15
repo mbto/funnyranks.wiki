@@ -13,17 +13,23 @@ CREATE DATABASE `funnyranks_stats_project1` CHARACTER SET 'utf8mb4' COLLATE 'utf
 3. Create MySQL user:
 ```
 -- username:funnyranks_stats_project1 password:funnyranks_stats_project1 (or yours)
+-- SET GLOBAL validate_password_check_user_name=OFF;
+-- SET GLOBAL validate_password_length=0;
+-- SET GLOBAL validate_password_mixed_case_count=0;
+-- SET GLOBAL validate_password_number_count=0;
+-- SET GLOBAL validate_password_policy=LOW;
+-- SET GLOBAL validate_password_special_char_count=0;
 CREATE USER `funnyranks_stats_project1`@`%` IDENTIFIED WITH mysql_native_password BY 'funnyranks_stats_project1';
-GRANT Alter, Alter Routine, Create, Create Routine, Create Temporary Tables, Create View, Delete, 
-Drop, Event, Execute, Grant Option, Index, Insert, Lock Tables, References, Select, Show View, 
-Trigger, Update ON `funnyranks_stats_project1`.* TO `funnyranks_stats_project1`@`%`;
+
+GRANT ALL PRIVILEGES ON `funnyranks_stats_project1`.* TO `funnyranks_stats_project1`@`%`;
+FLUSH PRIVILEGES;
 ```
 4. Download tables [https://github.com/mbto/funnyranks/blob/master/funnyranks_stats.sql](https://raw.githubusercontent.com/mbto/funnyranks/master/funnyranks_stats.sql)
 5. Import tables:
 
 Unix:
 ```
-mysql -u root --password=root --comments funnyranks_stats_project1 < "/opt/funnyranks_stats.sql"
+mysql -u root --password=root --comments funnyranks_stats_project1 < "/opt/funnyranks/funnyranks_stats.sql"
 ```
 Windows:
 ```
@@ -43,21 +49,24 @@ sv_logsecret 0 // 0-standard logging, without S2A_LOGKEY.
 mp_logdetail 0 // It's optional. Log damage from: 0-off; 1-opponents; 2-of their own; 3-both from opponents and from their own. The funnyranks doesn't need player's damages, so 0.
 ```
 11. Download [plugin funnyranks.amxx](https://github.com/mbto/funnyranks/tree/master/amxx-plugin), move into addons/amxmodx/plugins
-12. Add settings in `amxx.cfg` file:
+12. Add settings to `addons\amxmodx\configs\funnyranks.cfg` file:
 ```
 funnyranks_db_host "ip_of_project_database:3306"
 funnyranks_db_username "funnyranks_stats_project1"
 funnyranks_db_password "funnyranks_stats_project1"
 funnyranks_db_schema "funnyranks_stats_project1"
-funnyranks_ffa "0" // 0 - no ffa, rank HUD under crosshair not shows for enemy, 1 - ffa (free-for-all mode, example: CS-DeathMath), shows rank HUD under crosshair for all players
-funnyranks_merge_type "1" // 1 - nick, 2 - IP, 3 - SteamID. This value should be the one you set in the project settings on the frontend
-funnyranks_language "en" // Available "en" or "ru"
+// nick/ip/steamid. This value should be the one you set in the project settings on the frontend
+funnyranks_merge_type "nick"
+// supports only 'en' and 'ru'
+funnyranks_language "ru"
 ```
 
 13. Start a HLDS server or changelevel map
 
 Done
 
+![de_dust20300](https://github.com/user-attachments/assets/1aec4ba1-abc2-4023-93ff-aff8c8b637be)
+![de_dust20400](https://github.com/user-attachments/assets/a87780f1-ac6e-4b0e-a3d6-f755bfb340f4)
 
 ![de_dust20000](https://user-images.githubusercontent.com/8545291/131224459-b25b24a9-43a0-4a3b-9111-b7107d8bbe97.jpg)
 ![de_dust20001](https://user-images.githubusercontent.com/8545291/131224460-79f60128-149d-4ac4-90b8-136b0d9fd039.jpg)
@@ -66,18 +75,13 @@ Done
 ![de_dust20004](https://user-images.githubusercontent.com/8545291/131224464-55a75722-ca5b-4ec9-9d99-a9a9f1c7a1d5.jpg)
 ![de_dust20005](https://user-images.githubusercontent.com/8545291/131224465-fa73f2b2-a6bf-42a3-a028-5680f38d1fbb.jpg)
 
-English version:
-
-
 ![de_dust20003](https://user-images.githubusercontent.com/8545291/131229909-62f67cb3-1e3c-4784-8955-57bc111bbcd2.jpg)
 ![de_dust20004](https://user-images.githubusercontent.com/8545291/131229910-a9bc4d30-5c73-4041-8ee2-9ab219cf7688.jpg)
 ![de_dust20005](https://user-images.githubusercontent.com/8545291/131229905-3827b645-eff5-4850-9ab9-4798083267db.jpg)
 ![de_dust20006](https://user-images.githubusercontent.com/8545291/131229906-d1870fd4-37d6-4fb9-b1b6-826272fdeed7.jpg)
 ![de_dust20007](https://user-images.githubusercontent.com/8545291/131229908-83bcee04-ade3-49a9-8753-8020a016e793.jpg)
 
-Example /top15 players (synthetic data):
+Example /top15 players:
 
-
-![top10](https://user-images.githubusercontent.com/8545291/131252609-83a321b3-983c-4992-b0ef-2c39baba8d2c.png)
-
-![top10](https://user-images.githubusercontent.com/8545291/131256552-2458d7fe-623e-4d24-b1b8-1fd5252fa797.png)
+![de_dust20100](https://github.com/user-attachments/assets/38e65b2e-2c99-4751-924c-77702cb13d74)
+![de_dust20200](https://github.com/user-attachments/assets/78e5debd-2525-4708-bf93-cb411f0acf71)
