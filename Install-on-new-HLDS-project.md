@@ -65,6 +65,11 @@ funnyranks_language "ru"
 
 Done
 
+![t1](https://github.com/user-attachments/assets/37655d08-82ee-4f90-a026-1f27962d7a4f)
+![t2](https://github.com/user-attachments/assets/56055c67-a126-4922-bdeb-e618709abf73)
+![t3](https://github.com/user-attachments/assets/d93b9497-dc38-4fab-9663-9a41a29eb5a7)
+![t4](https://github.com/user-attachments/assets/9865a88f-a576-452b-9f64-583011b63fcd)
+
 ![de_dust20300](https://github.com/user-attachments/assets/1aec4ba1-abc2-4023-93ff-aff8c8b637be)
 ![de_dust20400](https://github.com/user-attachments/assets/a87780f1-ac6e-4b0e-a3d6-f755bfb340f4)
 
